@@ -135,6 +135,7 @@ Example row (copy/paste and edit):
 | [High-Pressure Pipe Acoustic Leak Detection System](https://github.com/GokulSiddarth3108/leak-detector) | An edge AI acoustic leak detection system for continuous high-pressure pipe monitoring using Silicon Labs SiWx917 hardware, MEMS microphone input, DSP, and TinyML inference. | [GokulSiddarth3108](https://github.com/GokulSiddarth3108) |
 | [SiWx917 External LED Blink](https://github.com/ab8642/siwx917-led-blink) | Blinks an external LED on SiWx917 (BRD2605A) using the Si91x GPIO driver and sleep timer via Simplicity Studio 5. | [ab8642](https://github.com/ab8642) |
 | [SiWx917 IR Sensor](https://github.com/ab8642/siwx917_IRsensor) | IR sensor interfacing on SiWx917 (BRD2605A) using the Si91x GPIO driver for object detection with serial output via Simplicity Studio 5. | [ab8642](https://github.com/ab8642) |
+| [Platform - Brushless DC Motor Speed Control with Hall Sensors](https://github.com/silabs-LaciA/platform-bldc-hall-motor-control) | This project implements a three-phase brushless DC (BLDC) motor speed control solution based on a six-step (trapezoidal) commutation scheme using Hall sensors. | [silabs-LaciA](https://github.com/silabs-LaciA) |
 
 ### Proprietary
 | Project (GitHub) | Description | Author/Contributor |
