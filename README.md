@@ -109,7 +109,7 @@ Example row (copy/paste and edit):
 ### Hardware Prototypes
 | Project (GitHub) | Description | Author/Contributor |
 |:--|:--|:--|
-|   |   |   |
+| [FPGA-based Neural Network Accelerator](https://github.com/Pankaj-Singh-Rawat/FPGA_based_neural_network_accelerator) | Hand-written Verilog FPGA accelerator on PYNQ-Z2 (Zynq-7020) for INT8 quantized MNIST handwritten digit (0–9) inference. | [@Pankaj-Singh-Rawat](https://github.com/Pankaj-Singh-Rawat) |
 
 ### IoT Utilities (Tools)
 
